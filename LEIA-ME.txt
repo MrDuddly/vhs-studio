@@ -1,0 +1,6 @@
+VHS Studio
+
+Abra index.html no Chrome ou Edge (extraia o zip antes).
+css/theme.css = cores e visual | css/base.css = layout do editor
+js/app.js = editor | js/interface.js = logo, tema e janelas
+img/logo.svg = logo

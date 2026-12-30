@@ -1,0 +1,37 @@
+/* Cores dos dois temas: edite aqui */
+:root[data-theme=light]{--bg:#e8dcc0;--pn:#fbf5e6;--tx:#1b1714;--ln:#1b1714;--ac:#d62f3f;--mat:#d9cba9;color-scheme:light}
+:root[data-theme=dark]{--bg:#121013;--pn:#1d1a1f;--tx:#f4ead2;--ln:#6d6357;--ac:#e63946;--mat:#0b0a0c;color-scheme:dark}
+html,body{height:100%}
+body{display:flex;flex-direction:column;background:var(--bg);color:var(--tx);overflow:hidden}
+/* textura de papelão */
+body,#add,aside,.popbody{background-image:repeating-radial-gradient(circle at 17% 31%,#7a5b2a14 0 1px,#0000 1px 4px),repeating-radial-gradient(circle at 81% 67%,#ffffff0c 0 1px,#0000 1px 5px)}
+header{background:var(--pn);border:0;padding:8px 12px 16px;position:relative;flex:none}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:9px;background:linear-gradient(#e63946 0 33%,#f77f00 0 66%,#fcbf49 0)}
+#logo{height:46px;margin-right:12px}
+button,select,header button{background:var(--pn);color:var(--tx);border:2px solid var(--ln);border-radius:3px;font-weight:600}
+button:hover{border-color:var(--ac);transform:translateY(-1px)}
+header button{box-shadow:2px 2px 0 var(--ln)}
+#bPng,#bPdf{background:var(--ac);color:#fff}
+.on,#rail button.on{background:var(--ac);color:#fff}
+#msg{color:var(--ac)}
+h2{font:13px Bungee,Impact,sans-serif;border-bottom:3px double var(--ac);padding-bottom:3px}
+main{display:flex;flex:1;min-height:0}
+#add{width:340px;height:auto;flex:none;border-right:3px solid var(--ln);background-color:var(--pn)}
+aside{width:290px;height:auto;flex:none;border-left:3px solid var(--ln);background-color:var(--pn)}
+#stage{flex:1;height:auto;background:var(--mat);min-width:0}
+#rail{background:#141116;overflow:auto}#rail button{color:#f4ead2;background:none;border:0}#rail button.on{background:var(--ac)}
+#cv{box-shadow:6px 6px 0 #0006}
+#foot{flex:none;border-top:3px solid var(--ln);background:var(--pn)}
+section{flex:none;max-height:55%;overflow:auto;border-top:3px solid var(--ln);background:var(--pn)}
+section[hidden]{display:none}
+/* chave de tema */
+.switch{display:flex;grid-template-columns:none;align-items:center;gap:6px;margin:0 0 0 auto;font-weight:600;cursor:pointer}
+.switch input{appearance:none;width:52px;height:26px;border:2px solid var(--ln);border-radius:20px;background:radial-gradient(circle at 13px 11px,#fcbf49 9px,#0000 10px) #2a9d8f;cursor:pointer}
+.switch input:checked{background:radial-gradient(circle at 37px 11px,#f4ead2 9px,#0000 10px) #141116}
+/* janelas soltas */
+.popbody{display:block;overflow:auto;height:100%;margin:0;background-color:var(--pn)}
+.popbody>#add{width:100%;height:100%;display:flex;border:0}
+.popbody>aside{width:100%;height:100%;border:0}
+.popbody>section{max-height:none;border:0}
+@media(max-width:800px){body{overflow:auto}main{flex-wrap:wrap}#add,aside{width:100%;height:60vh}#stage{flex:none;width:100%;height:60vh}}
+#panels input[type=color],input[type=color]{padding:2px;height:34px}header{gap:8px}

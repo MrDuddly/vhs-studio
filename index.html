@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VHS Studio</title>
+<meta name="claude:search" content="VHS cover and label maker. Import images, text and fonts, build layered collages, align and edit them, preview the box and tape in 3D, and export PNG or print-ready PDF.">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald&family=Archivo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="icon" href="img/logo.svg">
+</head><body>
+<header><h1>VHS Studio</h1>
+<span id="tabs"></span>
+<button id="bImg">Upload files</button><select id="tool" style="width:auto" aria-label="Tool"><option value="move">Move</option><option value="erase">Eraser</option><option value="paint">Brush</option></select>
+<input id="bsize" type="range" min="1" max="20" value="4" style="width:80px" aria-label="Brush size"><input id="bcol" type="color" value="#ee4b2b" style="width:44px" aria-label="Brush color">
+<button id="bUndo">Undo</button><button id="bPng">Export PNG</button><button id="bPdf">Print PDF (A3)</button><button id="bSave">Save project</button><button id="bOpen">Open project</button>
+<span id="msg" role="status"></span>
+<input type="file" id="fImg" accept="image/*,.txt,.ttf,.otf,.woff,.woff2" multiple hidden><input type="file" id="fPrj" accept=".json" hidden></header>
+<main><nav id="add"></nav><div id="stage"><canvas id="cv"></canvas></div>
+<aside><label>Background<input type="color" id="bg"></label><h2>Layers</h2><div id="layers"></div><div id="props"></div></aside></main>
+<section style="padding:10px"><h2>3D preview (drag to rotate)</h2><button id="vBox" class="on">Box</button> <button id="vTape">Tape</button><div id="pv"></div></section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/app.js"></script>
+<script src="js/interface.js"></script>
+</body></html>
